@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoClicker</string>
+    <string name="accessibility_service_label">AutoClicker Gesture Service</string>
+    <string name="accessibility_service_description">Allows AutoClicker to perform taps and swipes on the screen so your macros can run in other apps. This service only dispatches gestures and does not collect or read screen content.</string>
+</resources>
